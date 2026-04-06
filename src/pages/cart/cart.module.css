@@ -1,13 +1,21 @@
+.cartcon{
+    height: 100vh;
+    margin-top: 0;
+    background-color: bisque;
+}
 .header{
     text-align: center;
     font-size: 20px;
+}
+.yourCart{
+    margin-top: 0;
+    padding-top: 25px;
 }
 .cartcontainer{
     display: flex;
     justify-content: center;
     align-items: center;
 }
-
 .products{
     width: 100%;
     height: auto;

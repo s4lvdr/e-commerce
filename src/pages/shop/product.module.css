@@ -8,6 +8,9 @@
     height: 200px;
     display: flex;
 }
+.shop{
+    background-color: rgb(255, 255, 255);
+}
 .hub{
     color: black;
     margin-left: 20px;
@@ -58,6 +61,9 @@
     .products{
         grid-template-columns: 1fr 1fr;
     }
+    .shop{
+    background-color: rgb(255, 255, 255);
+}
     .shopTitle{
         height: 90px;
     }

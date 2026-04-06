@@ -11,12 +11,13 @@ const Cart = () => {
   const navigate = useNavigate()
   return (
       <>
-      <div className={style.header}>
-        <h1>Your Cart Items</h1>
+    <div className={style.cartcon}>
+        <div className={style.header}>
+        <h1 className={style.yourCart}>Your Cart Items</h1>
           {totalAmount > 0 ? 
       <div className={style.subTotal}>
         <p>Subtotal: Php{totalAmount} </p>
-        <button onClick={()=> navigate("/e-commerce/")} className={style.continueShopping}>Continue Shopping</button>
+        <button onClick={()=> navigate("/")} className={style.continueShopping}>Continue Shopping</button>
         <button className={style.checkout}>Checkout</button>
       </div>
       : <h2>Your Cart is empty</h2>
@@ -33,6 +34,7 @@ const Cart = () => {
       })}
       </div>
     
+    </div>
     </div>
       </>
   )
