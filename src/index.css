@@ -1,3 +1,14 @@
-body{
-    margin: 0;
+:root {
+  --bg: #ffffff; /* default (light mode) */
+}
+
+body {
+  background-color: var(--bg);
+  margin: 0;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #ffffff; /* still white in dark mode */
+  }
 }

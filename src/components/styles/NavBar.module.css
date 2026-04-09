@@ -28,14 +28,14 @@
 }
 @media (max-width: 500px){
  .logo{
-    font-size: 10px;
+    font-size: 12px;
  }
  .links{
     margin-right: 20px; 
-    font-size: 12px;
+    font-size: 14px;
  }
  .cartlogo{
-    font-size: 20px;
+    font-size: 25px;
  }
  .navBar{
      height: 50px;
