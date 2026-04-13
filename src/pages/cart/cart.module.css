@@ -1,6 +1,7 @@
 .cartcon{
     height: 100vh;
     margin-top: 0;
+    background-color: #f3f3f3;
 }
 .header{
     text-align: center;
@@ -92,6 +93,9 @@
     box-shadow: 0 0 8px 0.9px rgba(0, 0, 0, 0.7);
 }
 @media (max-width:500px) {
+    .cartcon{
+    background-color: #f3f3f3;
+}
     .product{
            width: 250px;
     }
