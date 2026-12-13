@@ -107,7 +107,7 @@ const Shop = () => {
       </section>
 
       <footer className={style.footer}>
-        <span>guitar<span>hub</span></span>
+        <span>Guitar<span>Hub</span></span>
         <p>Good guitars. Good days. Great music.</p>
       </footer>
     </div>
