@@ -1,45 +1,99 @@
-.navBar{
-    top: 0;
-    position:sticky;
-    width:100vw;
-    height: 80px;
-    background-color: rgb(0, 0, 0);
-    display: flex;
-    justify-content: flex-end;
-    align-items: center;
+.navBar {
+  position: sticky;
+  z-index: 5;
+  top: 0;
+  width: 100%;
+  background: rgba(247, 245, 240, 0.94);
+  border-bottom: 1px solid rgba(36, 35, 31, 0.08);
+  backdrop-filter: blur(16px);
 }
-.cartlogo{
-    font-size:30px
+
+.inner {
+  display: flex;
+  width: min(1180px, calc(100% - 64px));
+  height: 76px;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 auto;
 }
-.logo{
-    padding-left: 20px;
-    color: rgb(255, 255, 255);
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  color: var(--ink);
+  font-size: 19px;
+  font-weight: 750;
+  letter-spacing: -0.8px;
+  text-decoration: none;
 }
-.links{
-    margin-right: 50px;
-    display: flex;
-    align-items: center;
-    margin-left: auto;
+
+.logoAccent {
+  color: var(--orange);
 }
+
+.logoMark {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  border-radius: 11px;
+  background: var(--orange  );
+  color: #fff;
+}
+
+.links {
+  display: flex;
+  height: 100%;
+  align-items: center;
+  gap: 34px;
+}
+
 .links a {
-    color: rgb(255, 255, 255);
-    text-decoration: none;
-    margin-left: 20px;
+  color: #6a675f;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 160ms ease;
 }
-@media (max-width: 500px){
- .logo{
-    font-size: 12px;
- }
- .links{
-    margin-right: 20px; 
-    font-size: 14px;
- }
- .cartlogo{
-    font-size: 25px;
- }
- .navBar{
-     height: 50px;
- }
 
+.links a:hover,
+.links .activeLink {
+  color: var(--ink);
+}
 
+.links .cartLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--ink);
+}
+
+.cartCount {
+  display: grid;
+  min-width: 23px;
+  height: 23px;
+  place-items: center;
+  padding: 0 6px;
+  border-radius: 20px;
+  background: #e9e5db;
+  color: var(--green);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+@media (max-width: 600px) {
+  .inner {
+    width: calc(100% - 36px);
+    height: 64px;
+  }
+
+  .logo {
+    gap: 8px;
+    font-size: 17px;
+  }
+
+  .links {
+    gap: 20px;
+  }
 }
